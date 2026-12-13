@@ -1,0 +1,99 @@
+body.theme-finance {
+  --paper: #edf2f5;
+  --panel: #fbfcfd;
+  --ink: #13202b;
+  --muted: #62727d;
+  --accent: #6de0b0;
+  --accent-ink: #10251f;
+  --hero-bg: #101b25;
+  --hero-text: #f4f8fa;
+  --hero-muted: #b7c6ce;
+  --market-bg: #101b25;
+  --readiness-bg: #dce8e7;
+  background:
+    linear-gradient(rgba(19, 32, 43, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(19, 32, 43, 0.035) 1px, transparent 1px),
+    var(--paper);
+  background-size: 30px 30px;
+}
+
+.theme-finance .sector-hero {
+  grid-template-columns: minmax(0, 1.15fr) minmax(330px, 0.85fr);
+}
+
+.finance-dashboard {
+  width: min(390px, 100%);
+  padding: 21px;
+  border: 1px solid rgba(109, 224, 176, 0.36);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #1d2b37, #111b24);
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.26);
+  transform: rotate(2deg);
+}
+
+.dashboard-head,
+.dashboard-row,
+.dashboard-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-head {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: #b7c6ce;
+  font: 9px var(--mono);
+}
+
+.dashboard-status {
+  color: var(--accent);
+}
+
+.dashboard-title {
+  margin: 20px 0 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dashboard-row {
+  min-height: 48px;
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #9eafb8;
+  font-size: 10px;
+}
+
+.dashboard-row b {
+  color: white;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.dashboard-foot {
+  gap: 7px;
+  margin-top: 16px;
+  color: var(--accent);
+  font: 8px var(--mono);
+}
+
+.dashboard-foot i {
+  width: 18px;
+  height: 1px;
+  background: rgba(109, 224, 176, 0.55);
+}
+
+.theme-finance .competitor-card {
+  border-radius: 2px;
+}
+
+.theme-finance .market-readout {
+  border-left-width: 4px;
+}
+
+@media (max-width: 760px) {
+  .theme-finance .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

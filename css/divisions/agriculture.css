@@ -1,0 +1,99 @@
+body.theme-agriculture {
+  --paper: #f3f1e7;
+  --panel: #fbfaf4;
+  --ink: #233626;
+  --muted: #66745f;
+  --accent: #b6d77c;
+  --accent-ink: #253b20;
+  --hero-bg: #213727;
+  --hero-text: #f4f3e8;
+  --hero-muted: #c1cbb5;
+  --market-bg: #293d2c;
+  --readiness-bg: #e1e6d5;
+  background:
+    radial-gradient(ellipse at 80% 6%, rgba(182, 215, 124, 0.13), transparent 32%),
+    var(--paper);
+}
+
+.theme-agriculture .sector-hero {
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+}
+
+.theme-agriculture .sector-kicker,
+.theme-agriculture .section-kicker {
+  color: #597633;
+}
+
+.theme-agriculture .sector-hero .sector-kicker {
+  color: var(--accent);
+}
+
+.field-plan {
+  width: min(400px, 100%);
+  padding: 19px;
+  border: 1px solid rgba(182, 215, 124, 0.45);
+  border-radius: 40% 40% 5px 5px;
+  background: linear-gradient(160deg, #344d37, #192e23);
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.22);
+  transform: rotate(-2deg);
+}
+
+.field-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 20px 4px 16px;
+  color: #ccd9ba;
+  font: 8px var(--mono);
+}
+
+.field-title b {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.field-row {
+  min-height: 39px;
+  display: grid;
+  grid-template-columns: 22px repeat(4, 1fr);
+  align-items: center;
+  gap: 5px;
+}
+
+.field-row > span {
+  color: #a6b69b;
+  font: 8px var(--mono);
+}
+
+.field-row i {
+  height: 23px;
+  border: 1px solid rgba(196, 220, 159, 0.42);
+  border-radius: 50% 50% 2px 2px;
+  background: linear-gradient(180deg, rgba(182, 215, 124, 0.38), rgba(182, 215, 124, 0.06));
+}
+
+.field-row:nth-of-type(3) i:nth-of-type(even) {
+  background: linear-gradient(180deg, rgba(224, 185, 104, 0.38), rgba(224, 185, 104, 0.05));
+}
+
+.field-legend {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  color: #bfd0b4;
+  font: 7px var(--mono);
+}
+
+.theme-agriculture .offer-card {
+  border-radius: 4px 4px 22px 4px;
+  background: #fbfaf4;
+}
+
+@media (max-width: 760px) {
+  .theme-agriculture .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

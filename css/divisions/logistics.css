@@ -1,0 +1,149 @@
+body.theme-logistics {
+  --paper: #eff3f5;
+  --panel: #ffffff;
+  --ink: #17283b;
+  --muted: #657789;
+  --accent: #62d7e5;
+  --accent-ink: #102837;
+  --hero-bg: #101d2d;
+  --hero-text: #f4f8fa;
+  --hero-muted: #b6c8d7;
+  --market-bg: #17283b;
+  --readiness-bg: #dfe9ee;
+  background:
+    linear-gradient(rgba(23, 40, 59, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 40, 59, 0.04) 1px, transparent 1px),
+    var(--paper);
+  background-size: 36px 36px;
+}
+
+.theme-logistics .sector-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.95fr);
+}
+
+.theme-logistics .sector-kicker,
+.theme-logistics .section-kicker {
+  color: #237b8a;
+}
+
+.theme-logistics .sector-hero .sector-kicker {
+  color: var(--accent);
+}
+
+.route-board {
+  width: min(420px, 100%);
+  padding: 19px;
+  border: 1px solid rgba(98, 215, 229, 0.4);
+  background: #16283a;
+  box-shadow: 0 23px 55px rgba(0, 0, 0, 0.28);
+}
+
+.route-head,
+.route-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  color: #c6d6de;
+  font: 8px var(--mono);
+}
+
+.route-head {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.route-head b {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.route-canvas {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+  background-image: radial-gradient(rgba(164, 196, 209, 0.26) 1px, transparent 1px);
+  background-size: 17px 17px;
+}
+
+.route-track {
+  position: absolute;
+  top: 45px;
+  left: 50px;
+  width: 220px;
+  height: 115px;
+  border-top: 2px dashed var(--accent);
+  border-right: 2px dashed var(--accent);
+  border-bottom: 2px dashed var(--accent);
+  border-radius: 0 38px 38px 0;
+  transform: rotate(-8deg);
+}
+
+.hub {
+  position: absolute;
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: #16283a;
+  color: var(--accent);
+  font: 10px var(--mono);
+}
+
+.hub small {
+  position: absolute;
+  top: 47px;
+  left: 50%;
+  color: #b7c8d3;
+  font-size: 7px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.hub-origin {
+  top: 34px;
+  left: 26px;
+}
+
+.hub-mid {
+  top: 111px;
+  left: 48%;
+}
+
+.hub-dest {
+  top: 48px;
+  right: 20px;
+}
+
+.route-foot {
+  justify-content: center;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  color: #9eb4c2;
+  font-size: 7px;
+}
+
+.route-foot i {
+  width: 18px;
+  height: 1px;
+  background: var(--accent);
+}
+
+.theme-logistics .offer-card {
+  border-radius: 3px;
+}
+
+.theme-logistics .offer-card > span {
+  display: inline-block;
+  padding: 5px 7px;
+  background: #dff3f5;
+}
+
+@media (max-width: 760px) {
+  .theme-logistics .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

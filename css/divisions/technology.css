@@ -1,0 +1,141 @@
+body.theme-technology {
+  --paper: #f0eff7;
+  --panel: #fbfaff;
+  --ink: #22213b;
+  --muted: #6c6a85;
+  --accent: #b8a2ff;
+  --accent-ink: #251b4c;
+  --hero-bg: #15152a;
+  --hero-text: #f7f5ff;
+  --hero-muted: #c0bed2;
+  --market-bg: #1e1c35;
+  --readiness-bg: #e5e0f3;
+  background:
+    radial-gradient(circle at 5% 12%, rgba(184, 162, 255, 0.1), transparent 25%),
+    var(--paper);
+}
+
+.theme-technology .sector-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(330px, 0.95fr);
+}
+
+.theme-technology .sector-kicker,
+.theme-technology .section-kicker {
+  color: #6c58ae;
+}
+
+.theme-technology .sector-hero .sector-kicker {
+  color: var(--accent);
+}
+
+.terminal-window {
+  width: min(430px, 100%);
+  overflow: hidden;
+  border: 1px solid rgba(184, 162, 255, 0.4);
+  border-radius: 10px;
+  background: #1b1b33;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.32);
+  transform: perspective(900px) rotateY(-7deg);
+}
+
+.terminal-bar {
+  height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: #24233f;
+}
+
+.terminal-bar > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff8478;
+}
+
+.terminal-bar > span:nth-child(2) {
+  background: #f0c66f;
+}
+
+.terminal-bar > span:nth-child(3) {
+  background: #84d9a5;
+}
+
+.terminal-bar b {
+  margin-left: auto;
+  color: #aaa6c1;
+  font: 8px var(--mono);
+}
+
+.terminal-content {
+  min-height: 213px;
+  padding: 24px 19px;
+  color: #e5e2f2;
+  font: 10px var(--mono);
+}
+
+.terminal-content p {
+  margin: 0 0 18px;
+}
+
+.terminal-content p i {
+  display: inline-block;
+  width: 29px;
+  color: #77748f;
+  font-style: normal;
+}
+
+.terminal-green {
+  color: #8ddbb7;
+}
+
+.terminal-content p b {
+  color: #e4c77c;
+  font-weight: 400;
+}
+
+.terminal-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 26px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #9996b1;
+  font-size: 8px;
+}
+
+.terminal-status b {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.theme-technology .offer-card {
+  border: 1px solid rgba(108, 88, 174, 0.16);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(54, 45, 99, 0.04);
+}
+
+.theme-technology .competitor-card {
+  border-radius: 10px;
+}
+
+.theme-technology .offer-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .theme-technology .sector-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-technology .offer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .terminal-window {
+    transform: none;
+  }
+}

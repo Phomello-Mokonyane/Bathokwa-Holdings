@@ -1,0 +1,134 @@
+body.theme-retail {
+  --paper: #f7f1e7;
+  --panel: #fffaf3;
+  --ink: #2a2520;
+  --muted: #78695d;
+  --accent: #ef8150;
+  --accent-ink: #391e13;
+  --hero-bg: #f3dfc5;
+  --hero-text: #2a2520;
+  --hero-muted: #6e6055;
+  --market-bg: #36261d;
+  --readiness-bg: #e9dccb;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(239, 129, 80, 0.08), transparent 25%),
+    var(--paper);
+}
+
+.theme-retail .division-header {
+  border-bottom-color: rgba(42, 37, 32, 0.09);
+}
+
+.theme-retail .sector-hero {
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+}
+
+.theme-retail .sector-kicker,
+.theme-retail .section-kicker {
+  color: #a64b2a;
+}
+
+.theme-retail .sector-hero h1 span {
+  color: #bd542e;
+}
+
+.theme-retail .hero-lede {
+  color: var(--hero-muted);
+}
+
+.theme-retail .hero-link {
+  color: #493b31;
+}
+
+.retail-board {
+  width: min(420px, 100%);
+  padding: 16px;
+  border: 1px solid rgba(42, 37, 32, 0.12);
+  border-radius: 7px;
+  background: #fffaf3;
+  box-shadow: 18px 22px 0 rgba(198, 102, 57, 0.12);
+}
+
+.shelf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 5px 16px;
+  color: #816a59;
+  font: 8px var(--mono);
+  letter-spacing: 0.06em;
+}
+
+.shelf-header b {
+  color: #b84f2b;
+  font-weight: 500;
+}
+
+.shelf-row {
+  min-height: 61px;
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border-top: 1px solid #e8dfd3;
+  color: #725e50;
+  font: 9px var(--mono);
+}
+
+.shelf-row b {
+  color: #302921;
+  font-size: 8px;
+  font-weight: 500;
+  text-align: right;
+}
+
+.shelf-dot {
+  width: 9px;
+  height: 20px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+.shelf-row:nth-of-type(3) .shelf-dot {
+  height: 15px;
+  background: #d4ae5e;
+}
+
+.shelf-row:nth-of-type(4) .shelf-dot {
+  height: 12px;
+  background: #819654;
+}
+
+.shelf-base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: 10px;
+  padding: 12px 4px 3px;
+  border-top: 3px solid #d5c6b5;
+  color: #8d7b6e;
+  font: 7px var(--mono);
+}
+
+.shelf-base i {
+  width: 13px;
+  height: 1px;
+  background: #c9b9a7;
+}
+
+.theme-retail .offer-card {
+  border-radius: 2px;
+}
+
+.theme-retail .offer-card:nth-child(2) {
+  background: #f0e2d2;
+}
+
+@media (max-width: 760px) {
+  .theme-retail .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,127 @@
+body.theme-healthcare {
+  --paper: #f0f7f5;
+  --panel: #ffffff;
+  --ink: #143937;
+  --muted: #607b78;
+  --accent: #54c6b6;
+  --accent-ink: #10332f;
+  --hero-bg: #d9efeb;
+  --hero-text: #143937;
+  --hero-muted: #55736f;
+  --market-bg: #143937;
+  --readiness-bg: #d9ebe7;
+  background: #f0f7f5;
+}
+
+.theme-healthcare .division-header {
+  border-bottom-color: rgba(20, 57, 55, 0.1);
+}
+
+.theme-healthcare .sector-hero {
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+}
+
+.theme-healthcare .sector-kicker,
+.theme-healthcare .section-kicker {
+  color: #187c70;
+}
+
+.theme-healthcare .sector-hero h1 span {
+  color: #167e72;
+}
+
+.theme-healthcare .hero-link {
+  color: #244e49;
+}
+
+.care-path {
+  width: min(380px, 100%);
+  padding: 20px;
+  border: 1px solid rgba(20, 57, 55, 0.12);
+  border-radius: 18px;
+  background: #fbfffe;
+  box-shadow: 0 24px 60px rgba(38, 118, 108, 0.13);
+}
+
+.care-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d9eae6;
+  color: #66827d;
+  font: 8px var(--mono);
+}
+
+.care-title b {
+  color: #167e72;
+  font-weight: 500;
+}
+
+.care-step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 65px;
+  padding: 10px 0;
+}
+
+.care-step i {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #d9efeb;
+  color: #167e72;
+  font: 10px var(--mono);
+  font-style: normal;
+}
+
+.care-step b,
+.care-step small {
+  display: block;
+}
+
+.care-step b {
+  font-size: 14px;
+}
+
+.care-step small {
+  margin-top: 4px;
+  color: #6e8782;
+  font-size: 10px;
+}
+
+.care-connector {
+  width: 1px;
+  height: 12px;
+  margin-left: 16px;
+  background: #9ccdc4;
+}
+
+.pulse-line {
+  width: 100%;
+  height: 44px;
+  margin-top: 7px;
+  fill: none;
+  stroke: #1b9d8e;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.theme-healthcare .offer-card {
+  border-radius: 15px;
+  box-shadow: 0 12px 35px rgba(20, 57, 55, 0.045);
+}
+
+.theme-healthcare .competitor-card {
+  border-radius: 12px;
+}
+
+@media (max-width: 760px) {
+  .theme-healthcare .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

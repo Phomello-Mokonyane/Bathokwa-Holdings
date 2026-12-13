@@ -1,0 +1,129 @@
+body.theme-mining {
+  --paper: #efebe3;
+  --panel: #f9f6f0;
+  --ink: #28231d;
+  --muted: #71685d;
+  --accent: #e9a94f;
+  --accent-ink: #35220d;
+  --hero-bg: #201d19;
+  --hero-text: #f5f0e8;
+  --hero-muted: #bbb2a5;
+  --market-bg: #29231d;
+  --readiness-bg: #e2d9c9;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(233, 169, 79, 0.1), transparent 30%),
+    #efebe3;
+}
+
+.theme-mining .sector-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(310px, 0.95fr);
+}
+
+.theme-mining .sector-kicker,
+.theme-mining .section-kicker {
+  color: #b4772d;
+}
+
+.theme-mining .sector-hero .sector-kicker {
+  color: var(--accent);
+}
+
+.theme-mining .sector-hero h1 {
+  max-width: 700px;
+}
+
+.geology-cutaway {
+  position: relative;
+  width: min(390px, 100%);
+  height: 300px;
+  overflow: hidden;
+  border: 1px solid rgba(233, 169, 79, 0.4);
+  border-radius: 4px;
+  background: #302c27;
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.28);
+}
+
+.geology-label {
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  left: 17px;
+  color: #f1d09e;
+  font: 8px var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.strata {
+  position: absolute;
+  left: -12%;
+  width: 125%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  transform: rotate(-7deg);
+  font: 8px var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.strata-top {
+  top: 67px;
+  height: 60px;
+  background: #555147;
+  color: #ddd4c6;
+}
+
+.strata-mid {
+  top: 126px;
+  height: 74px;
+  background: #7a6347;
+  color: #f1d5aa;
+}
+
+.strata-deep {
+  top: 199px;
+  height: 100px;
+  background: #443b32;
+  color: #e6b974;
+}
+
+.strata-deep b {
+  font-size: 7px;
+  font-weight: 400;
+}
+
+.survey-line {
+  position: absolute;
+  z-index: 2;
+  top: 32px;
+  left: 62%;
+  height: 235px;
+  border-left: 1px dashed var(--accent);
+  transform: rotate(12deg);
+}
+
+.survey-pin {
+  position: absolute;
+  z-index: 3;
+  top: 42px;
+  left: 58%;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #201d19;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.theme-mining .offer-card {
+  border-radius: 3px;
+  background: #f9f6f0;
+}
+
+.theme-mining .competitor-card {
+  border-radius: 3px;
+}
+
+@media (max-width: 760px) {
+  .theme-mining .sector-hero {
+    grid-template-columns: 1fr;
+  }
+}

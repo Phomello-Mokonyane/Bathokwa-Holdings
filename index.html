@@ -1,176 +1,273 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BATHOKWA HOLDINGS - Homes That Stay In The Family</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Space+Grotesk:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<meta name="theme-color" content="#111214">
+<meta name="description" content="Explore Bathokwa Holdings' current website and software development services, alongside its long-term South African group vision.">
+<meta property="og:title" content="Bathokwa Holdings | A South African Group in the Making">
+<meta property="og:description" content="Current IT services and a long-term plan for a ten-division South African group.">
+<meta property="og:type" content="website">
+<title>Bathokwa Holdings | A South African Group in the Making</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/holdings.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
-<!-- my nav -->
-<nav>
-<div class="logo-box">
-<div class="bh">BH</div>
-<div>
-<b>BATHOKWA HOLDINGS</b>
-<small>SINCE 1982 • LIMPOPO</small>
-</div>
-</div>
-<div class="nav-links" id="navLinks">
-<a onclick="goTo('story')">Our Story</a>
-<a onclick="goTo('work')">Projects</a>
-<a onclick="goTo('services')">Services</a>
-<a onclick="goTo('process')">Process</a>
-<button class="btn-orange" onclick="goTo('contact')">Mark Your Stand</button>
-</div>
-<div class="hamburger" id="hamburger">☰</div>
+<header class="site-header">
+<a class="brand" href="index.html" aria-label="Bathokwa Holdings home">
+<span class="brand-mark" aria-hidden="true">BH</span>
+<span><strong>BATHOKWA</strong><small>HOLDINGS / SOUTH AFRICA</small></span>
+</a>
+<nav aria-label="Main navigation">
+<a href="#divisions">Divisions</a>
+<a href="#faq">FAQ</a>
+<a class="header-contact" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Bathokwa%20Holdings%20enquiry" target="_blank" rel="noopener noreferrer">Contact</a>
 </nav>
+</header>
 
-<!-- hero -->
-<section class="hero" id="home">
-<div class="hero-left">
-<h1>Homes your<br>grandchildren<br><span>will come home to.</span></h1>
-<p>Bathokwa Holdings. My grandfather started with one wheelbarrow in Seshego, 1982. Still family-run. Still honest brickwork — no shortcuts.</p>
-<div class="hero-btns">
-<button class="btn-orange" onclick="goTo('contact')">SEE HOUSE TYPES →</button>
-<button class="btn-ghost" onclick="goTo('work')">VIEW OUR WORK</button>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow"><span class="status-dot"></span> A LONG-TERM SOUTH AFRICAN VISION</p>
+<h1>One group.<br><span>Ten ways to build.</span></h1>
+<p class="hero-intro">Bathokwa Holdings currently provides website and software development, with a long-term plan to grow into a connected portfolio serving people, communities and the wider economy.</p>
+<div class="hero-actions">
+<a class="button button-lime" href="information-technology.html#current-services">Explore current IT services <span aria-hidden="true">↗</span></a>
+<a class="text-link" href="#divisions">Explore all divisions <span aria-hidden="true">↓</span></a>
 </div>
-<small class="loc">SESHEGO • POLOKWANE • MOKOPANE • CENTURION</small>
+<p class="hero-note">Information Technology is current. The other nine divisions are planned.</p>
 </div>
-<div class="hero-right">
-<img src="C:\Users\goodb\OneDrive\Documents\Bathokwa Holdings\images\hero.jpg" alt="crane sunset">
+<div class="hero-art">
+<div class="portfolio-structure" role="img" aria-label="Bathokwa Holdings connects nine planned divisions: financial services, retail and wholesale, mining, manufacturing, agriculture, tourism, healthcare, logistics and transport, and construction. Information Technology is the current division.">
+<p class="structure-label">ONE GROUP / TEN DIVISIONS</p>
+<div class="structure-header">
+<span class="structure-mark" aria-hidden="true">BH</span>
+<span class="structure-name"><strong>Bathokwa Holdings</strong><small>SHARED DIRECTION · LONG-TERM GROWTH</small></span>
+</div>
+<span class="structure-stem" aria-hidden="true"></span>
+<span class="structure-beam" aria-hidden="true"></span>
+<div class="structure-pillars" aria-hidden="true">
+<div class="structure-pillar"><span>01</span><strong>FINANCE</strong></div>
+<div class="structure-pillar"><span>02</span><strong>RETAIL</strong></div>
+<div class="structure-pillar"><span>03</span><strong>MINING</strong></div>
+<div class="structure-pillar"><span>04</span><strong>MANUFACTURING</strong></div>
+<div class="structure-pillar"><span>05</span><strong>AGRICULTURE</strong></div>
+<div class="structure-pillar"><span>06</span><strong>TOURISM</strong></div>
+<div class="structure-pillar"><span>07</span><strong>HEALTHCARE</strong></div>
+<div class="structure-pillar"><span>08</span><strong>LOGISTICS</strong></div>
+<div class="structure-pillar"><span>10</span><strong>CONSTRUCTION</strong></div>
+</div>
+<div class="structure-foundation">
+<span><small>DIVISION 09 · CURRENT</small><strong>Information Technology</strong></span>
+<span class="foundation-status">CURRENT</span>
+</div>
 </div>
 </section>
 
-<!-- ticker -->
-<div class="ticker">
-<div class="ticker-track" id="tickerTrack">
-<span>2-BED STARTER • 3-BED FAMILY • 4-BED LEGACY • DOUBLE STOREY • CLUSTER • RDP 45M² • CUSTOM PLAN • </span>
-<span>2-BED STARTER • 3-BED FAMILY • 4-BED LEGACY • DOUBLE STOREY • CLUSTER • RDP 45M² • CUSTOM PLAN • </span>
+<section class="current-services" id="current-services" aria-labelledby="current-services-title">
+<div class="current-services-copy">
+<p class="eyebrow">CURRENT DIVISION / INFORMATION TECHNOLOGY</p>
+<h2 id="current-services-title">Website and software development.</h2>
+<p>These are the current IT services offered by Bathokwa Holdings. Share your goals and requirements so the project scope can be discussed and confirmed.</p>
+<div class="current-service-list">
+<strong>Current services</strong>
+<span>Website development · Software development</span>
+</div>
+<div class="customer-actions">
+<a class="button button-lime" href="information-technology.html#current-services">View IT services <span aria-hidden="true">↗</span></a>
+<a class="customer-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Website%20and%20software%20development%20enquiry" target="_blank" rel="noopener noreferrer">Enquire about a project <span aria-hidden="true">↗</span></a>
+</div>
+<div class="service-context">
+<a href="information-technology.html#market">View the IT market and service context <span aria-hidden="true">↗</span></a>
+<p>Project scope and suitability are confirmed through an enquiry. This hub does not make claims about specific software, technology stacks, response times or certifications.</p>
 </div>
 </div>
+<div class="enquiry-guidance" aria-label="Information to prepare for an IT enquiry">
+<article><span>01 / WEBSITE</span><h3>Describe the site you need</h3><p>Share the website's purpose, intended audience and any content or functions you already know you need.</p></article>
+<article><span>02 / SOFTWARE</span><h3>Explain the problem to solve</h3><p>Outline the task, workflow or user need the software should address, along with essential requirements.</p></article>
+<article><span>03 / NEXT STEP</span><h3>Discuss the project scope</h3><p>Project fit, requirements and scope can be reviewed before any delivery commitments are made.</p></article>
+</div>
+<p class="service-scope-note">Only website development and software development are identified here as current services. No additional IT services, technical certifications, security guarantees or delivery timelines are implied.</p>
+</section>
 
-<!-- story - unique wording -->
-<section class="story" id="story">
+<section class="portfolio-section" id="divisions" aria-labelledby="divisions-title">
+<div class="section-heading">
 <div>
-<h2>Started on one dusty stand<br><span>in Seshego, 1982.</span></h2>
-<p>My grandfather didn't have a company. He had a spirit level and a promise: never build what you wouldn't let your own family live in. That's still our rule today.</p>
-<div class="stats">
-<div><b>42+</b><small>YEARS BUILDING</small></div>
-<div><b>340+</b><small>HOMES DONE</small></div>
-<div><b>100%</b><small>FAMILY RUN</small></div>
+<p class="eyebrow">THE PORTFOLIO / 01—10</p>
+<h2 id="divisions-title">Different industries.<br><span>One long-term ambition.</span></h2>
 </div>
-<button class="btn-orange" onclick="goTo('work')">SEE WHAT WE BUILT →</button>
+<p>Information Technology is the current division, offering website and software development. The other nine divisions, including Construction, are planned concepts and are not currently available.</p>
 </div>
-<div class="story-imgs">
-<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800">
-<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=800" class="down">
+
+<div class="division-grid">
+<article class="division-card finance">
+<div class="card-top"><span class="division-number">01</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">F / S</div>
+<h3>Financial Services</h3>
+<p>Financial capability, practical support for small businesses and responsible access to finance.</p>
+<div class="card-actions">
+<a href="financial-services.html" aria-label="Explore the planned Financial Services division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Financial%20Services" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card retail">
+<div class="card-top"><span class="division-number">02</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">R / W</div>
+<h3>Retail &amp; Wholesale</h3>
+<p>Everyday retail and dependable wholesale supply for households, trades and local enterprises.</p>
+<div class="card-actions">
+<a href="retail-wholesale.html" aria-label="Explore the planned Retail and Wholesale division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Retail%20and%20Wholesale" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card mining">
+<div class="card-top"><span class="division-number">03</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">M / N</div>
+<h3>Mining</h3>
+<p>A future resources business grounded in lawful permissions, safety and responsible stewardship.</p>
+<div class="card-actions">
+<a href="mining.html" aria-label="Explore the planned Mining division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Mining" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card manufacturing">
+<div class="card-top"><span class="division-number">04</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">M / F</div>
+<h3>Manufacturing</h3>
+<p>Locally made components and materials, with quality and reliable delivery at the centre.</p>
+<div class="card-actions">
+<a href="manufacturing.html" aria-label="Explore the planned Manufacturing division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Manufacturing" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card agriculture">
+<div class="card-top"><span class="division-number">05</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">A / G</div>
+<h3>Agriculture</h3>
+<p>Food production and value-chain opportunities shaped by local knowledge and careful use of resources.</p>
+<div class="card-actions">
+<a href="agriculture.html" aria-label="Explore the planned Agriculture division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Agriculture" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card tourism">
+<div class="card-top"><span class="division-number">06</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">T / M</div>
+<h3>Tourism</h3>
+<p>Considered South African stays and experiences connected to local places and people.</p>
+<div class="card-actions">
+<a href="tourism.html" aria-label="Explore the planned Tourism division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Tourism" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card healthcare">
+<div class="card-top"><span class="division-number">07</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">H / C</div>
+<h3>Healthcare</h3>
+<p>Accessible, patient-centred care concepts developed with qualified professionals.</p>
+<div class="card-actions">
+<a href="healthcare.html" aria-label="Explore the planned Healthcare division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Healthcare" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card logistics">
+<div class="card-top"><span class="division-number">08</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">L / T</div>
+<h3>Logistics &amp; Transport</h3>
+<p>Regional movement of goods and people, planned around reliability and visibility.</p>
+<div class="card-actions">
+<a href="logistics-transport.html" aria-label="Explore the planned Logistics and Transport division">Explore division <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Logistics%20and%20Transport" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+<article class="division-card technology">
+<div class="card-top"><span class="division-number">09</span><span class="current-tag">CURRENT</span></div>
+<div class="card-symbol" aria-hidden="true">I / T</div>
+<h3>Information Technology</h3>
+<p>Current services: website development and software development.</p>
+<div class="card-actions">
+<a href="information-technology.html#current-services" aria-label="View current Information Technology services">View services <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Website%20and%20software%20development%20enquiry" target="_blank" rel="noopener noreferrer">Enquire about a project</a>
+</div>
+</article>
+<article class="division-card construction">
+<div class="card-top"><span class="division-number">10</span><span class="planned-tag">PLANNED</span></div>
+<div class="card-symbol" aria-hidden="true">B / D</div>
+<h3>Construction</h3>
+<p>A future residential construction concept; services are not currently offered.</p>
+<div class="card-actions">
+<a href="construction.html" aria-label="Explore the planned Construction concept">Explore concept <span aria-hidden="true">↗</span></a>
+<a class="interest-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=Interest%20in%20planned%20division%3A%20Construction" target="_blank" rel="noopener noreferrer">Register interest</a>
+</div>
+</article>
+</div>
+<p class="planned-note">Register-interest links open a Gmail draft; they are not service bookings, waitlist positions or guarantees that a planned division will launch.</p>
+</section>
+
+<section class="approach-section" id="approach" aria-labelledby="approach-title">
+<div class="approach-title">
+<p class="eyebrow">BUILD WITH INTENTION</p>
+<h2 id="approach-title">Ambition, with<br><span>the groundwork first.</span></h2>
+<p>Different sectors need different expertise. Bathokwa's plan is to develop each venture in stages, not to promise services before the people, capital and approvals are in place.</p>
+</div>
+<div class="approach-steps">
+<article><span>01 / RESEARCH</span><h3>Understand the need</h3><p>Validate customer demand, local conditions and a sustainable business model.</p></article>
+<article><span>02 / PREPARE</span><h3>Build the capability</h3><p>Secure qualified leadership, operating partners, capital and required permissions.</p></article>
+<article><span>03 / LAUNCH</span><h3>Earn trust over time</h3><p>Start with a clear offer, measure results and grow only when delivery is dependable.</p></article>
 </div>
 </section>
 
-<!-- projects -->
-<section class="projects" id="work">
-<h2>Streets we've built,<br><span>roofs we've raised.</span></h2>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000"><div class="info"><p>SESHEGO, 2023</p><h3>Molepo 3-Bed Family Home</h3><button onclick="goTo('contact')">Get same design →</button></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000"><div class="info"><p>POLOKWANE</p><h3>Thabeng Estate - 4 Bed Legacy</h3><button onclick="goTo('contact')">Get same design →</button></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000"><div class="info"><p>MOKOPANE</p><h3>Double Storey Row Houses</h3><button onclick="goTo('contact')">Get same design →</button></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1000"><div class="info"><p>CENTURION</p><h3>Cluster Homes North</h3><button onclick="goTo('contact')">Get same design →</button></div></div>
+<section class="faq-section" id="faq" aria-labelledby="faq-title">
+<div class="faq-intro">
+<p class="eyebrow">USEFUL DETAILS / FAQ</p>
+<h2 id="faq-title">Know what to expect.</h2>
+<p>Clear answers about Bathokwa Holdings' current IT services and planned divisions.</p>
+</div>
+<div class="faq-list">
+<details>
+<summary>Which services are currently available?</summary>
+<p>Information Technology is the current division. Its current services are website development and software development. Project requirements and scope are discussed through an enquiry.</p>
+</details>
+<details>
+<summary>How do I enquire about website or software development?</summary>
+<p>Use the project enquiry link in the Information Technology section and describe the outcome you need, intended users and key requirements. The project scope must be reviewed before any delivery commitment.</p>
+</details>
+<details>
+<summary>Is Construction currently accepting projects?</summary>
+<p>No. Construction is a planned concept, not a current service. The construction page is retained as future planning material; it does not accept building orders, site-assessment requests or quotes.</p>
+</details>
+<details>
+<summary>Are the other divisions operating?</summary>
+<p>No. The other nine planned divisions, including Construction, are not currently offering services. Their register-interest links are expressions of interest, not bookings or confirmed waitlists.</p>
+</details>
+<details>
+<summary>Are construction images examples of completed Bathokwa projects?</summary>
+<p>No. Images on the construction concept page are labelled as illustrative design inspiration, not as evidence of completed Bathokwa projects or customer testimonials.</p>
+</details>
 </div>
 </section>
 
-<!-- services -->
-<section class="services" id="services">
-<h2>What we build,<br><span>and how we do it right.</span></h2>
-<div class="d-grid">
-<div class="d-item"><b>01</b><h4>Starter Homes</h4><p>2-bed 45-60m². Strong footing for future extension.</p></div>
-<div class="d-item"><b>02</b><h4>Family Homes</h4><p>3-bed 85-110m² with garage. Where most families live.</p></div>
-<div class="d-item"><b>03</b><h4>Legacy Homes</h4><p>4-bed 150m²+ Double volume. Built to inherit.</p></div>
-<div class="d-item"><b>04</b><h4>Walls & Paving</h4><p>Boundary walls, gates, paving - security that looks good.</p></div>
-<div class="d-item"><b>05</b><h4>Plans & Approvals</h4><p>We draw and get municipality approval for you.</p></div>
-<div class="d-item"><b>06</b><h4>Turnkey</h4><p>Empty stand to keys. You just bring furniture.</p></div>
+<section class="group-contact">
+<div>
+<p class="eyebrow">START A CONVERSATION</p>
+<h2>One vision.<br><span>Built step by step.</span></h2>
+<p>For website or software development enquiries, use the current IT service route above. For partnerships or general questions, email the group.</p>
+</div>
+<div class="group-contact-actions">
+<a class="button button-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Phomellomokonyane9%40gmail.com&amp;su=General%20or%20partnership%20enquiry" target="_blank" rel="noopener noreferrer">Compose general or partnership enquiry <span aria-hidden="true">↗</span></a>
+<p class="contact-fallback">Prefer another email app? <a href="mailto:Phomellomokonyane9@gmail.com?subject=General%20or%20partnership%20enquiry">Use this address</a>: <strong>Phomellomokonyane9@gmail.com</strong></p>
 </div>
 </section>
+</main>
 
-<!-- process -->
-<section class="process" id="process">
-<h2>From first chat to handover.</h2>
-<div class="process-wrap">
-<div class="line-bg"><div class="line-fill" id="lineFill"></div></div>
-<div class="steps">
-<div class="step"><div class="dot" id="dot1"></div><b>01</b><h4>Visit Your Stand</h4><p>We come, measure soil, check water. Free. No charge.</p></div>
-<div class="step"><div class="dot" id="dot2"></div><b>02</b><h4>Plan & Quote</h4><p>Fixed quote. No hidden costs. You approve all.</p></div>
-<div class="step"><div class="dot" id="dot3"></div><b>03</b><h4>Build While You Watch</h4><p>We send videos every Friday. Come anytime.</p></div>
-<div class="step"><div class="dot" id="dot4"></div><b>04</b><h4>Hand Over Keys</h4><p>COC, snag list done, clean house. Done.</p></div>
-</div>
-</div>
-</section>
-
-<!-- contact - more options -->
-<section class="contact" id="contact">
-<div class="contact-left">
-<h2>Ready to mark<br><span>your stand?</span></h2>
-<form id="contactForm">
-<input type="text" id="name" placeholder="Your name" required>
-<input type="tel" id="phone" placeholder="WhatsApp number" required>
-<input type="text" id="stand" placeholder="Stand location - e.g. Seshego Zone 4" required>
-
-<label>What house do you want?</label>
-<select id="houseType" required>
-<option value="">-- Choose --</option>
-<option>2-Bed RDP Style - 45m² - From R550k</option>
-<option>2-Bed Starter - 60m² - From R750k</option>
-<option>3-Bed Family - 85m² - From R950k</option>
-<option>3-Bed + Garage - 110m² - From R1.2M</option>
-<option>4-Bed Legacy - 150m² - From R1.6M</option>
-<option>Double Storey 4-Bed - 180m² - From R2.1M</option>
-<option>Townhouse Cluster Unit - 70m²</option>
-<option>Custom Plan - I have my own drawing</option>
-</select>
-
-<label>Extras (tick many):</label>
-<div class="extras-grid">
-<label><input type="checkbox" value="Solar + Inverter"> Solar</label>
-<label><input type="checkbox" value="Borehole"> Borehole</label>
-<label><input type="checkbox" value="Boundary Wall"> Wall</label>
-<label><input type="checkbox" value="Paving"> Paving</label>
-<label><input type="checkbox" value="Ceiling"> Ceiling</label>
-<label><input type="checkbox" value="Cupboards"> Cupboards</label>
-</div>
-
-<label>Budget?</label>
-<select id="budget">
-<option>R500k - R800k</option>
-<option>R800k - R1.1M</option>
-<option>R1.1M - R1.6M</option>
-<option>R1.6M - R2.5M</option>
-<option>Above R2.5M</option>
-</select>
-<div class="budget-row">
-<div class="pill" data-budget="R500k - R800k">R500k+</div>
-<div class="pill" data-budget="R800k - R1.1M">R800k+</div>
-<div class="pill" data-budget="R1.1M - R1.6M">R1.1M+</div>
-<div class="pill" data-budget="R1.6M - R2.5M">R1.6M+</div>
-</div>
-
-<textarea id="message" placeholder="Tell us about your stand..."></textarea>
-<button type="submit" class="btn-orange full">SEND - MARK MY STAND</button>
-<div class="success" id="successMsg"></div>
-</form>
-</div>
-<div class="contact-right">
-<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800" alt="house">
-<div class="visit-box">
-<small>VISIT US</small>
-<p>Seshego Industrial, next to Taxi Rank<br>Polokwane 0742<br><br>Mon-Sat 7am-5pm<br>WhatsApp: 082 123 4567</p>
-</div>
-</div>
-</section>
-
-<footer>© 2025 Bathokwa Holdings — Family builders since 1982</footer>
-
-<script src="js/main.js"></script>
+<footer class="site-footer">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">BH</span><span><strong>BATHOKWA</strong><small>HOLDINGS / SOUTH AFRICA</small></span></a>
+<p>Information Technology currently offers website and software development. The other nine divisions are planned concepts and are not currently available.</p>
+<span class="footer-year">© <span id="currentYear">2026</span> Bathokwa Holdings</span>
+</footer>
 </body>
 </html>
